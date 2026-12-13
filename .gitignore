@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+.ipynb_checkpoints/
+node_modules/
+.next/
+ml/models/*.pkl
+data/raw/
+data/processed/
